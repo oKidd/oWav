@@ -55,11 +55,13 @@ npm install
 npm run dev
 ```
 
-Para generar una versión distribuible:
+Para generar una versión distribuible de Windows x64:
 
 ```bash
 npm run dist
 ```
+
+El proceso descarga automáticamente `yt-dlp` y FFmpeg, y los incluye dentro del instalador. Se necesita conexión a Internet durante la primera compilación; no hace falta instalar esas herramientas en el PC donde se use oWav.
 
 ## Uso responsable
 
